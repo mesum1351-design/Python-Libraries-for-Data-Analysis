@@ -44,5 +44,3 @@ Developed practical experience in Python numerical computing, data manipulation,
 BSAI Undergraduate  
 Bahria University Islamabad
 
-## Learning Resource
-Coursera – Python Libraries for Data Analysis: NumPy and Pandas
